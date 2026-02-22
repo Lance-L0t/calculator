@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="main">
+        <input type="text" id="inp">
+        <br>
+        <input type="button" value="C" onclick = "backspace()" style="background-color: #eb2a0c; color: white;" >
+        <input type="button" value="." onclick = "btnclick('.')">
+        <input type="button" value="Ca" onclick = "btnclear()" style="background-color: #eb2a0c; color: white;">
+        <input type="button" value="-" onclick = "btnclick('-')">
+        <br>
+        <input type="button" value="1" onclick = "btnclick(1)">
+        <input type="button" value="2" onclick = "btnclick(2)">
+        <input type="button" value="3" onclick = "btnclick(3)">
+        <input type="button" value="/" onclick = "btnclick('/')">
+        <br>
+        <input type="button" value="4" onclick = "btnclick(4)">
+        <input type="button" value="5" onclick = "btnclick(5)">
+        <input type="button" value="6" onclick = "btnclick(6)">
+        <input type="button" value="+" onclick = "btnclick('+')">
+        <br>
+        <input type="button" value="7" onclick = "btnclick(7)">
+        <input type="button" value="8" onclick = "btnclick(8)">
+        <input type="button" value="9" onclick = "btnclick(9)">
+        <input type="button" value="*" onclick = "btnclick('*')">
+        <br>
+        <input type="button" value="=" onclick="answer()" class="equal" style="background-color: #eb2a0c;">
+        <input type="button" value="0" onclick = "btnclick(0)" class="zero">
+        <br>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
